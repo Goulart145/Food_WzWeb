@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webzilian® Food | Sistema Profissional para Restaurantes</title>
+  <meta name="description" content="Sistema profissional para restaurantes, delivery e food trucks. Aumente vendas, controle operações e escale com eficiência." />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body { background: #f8fafc; color: #0f172a; line-height: 1.6; }
+
+    .container { max-width: 1200px; margin: auto; padding: 60px 20px; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #f97316, #fb923c);
+      color: #fff;
+      padding: 100px 20px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 { font-size: 46px; margin-bottom: 20px; }
+    .hero p { font-size: 20px; margin-bottom: 30px; }
+
+    .cta {
+      display: inline-block;
+      background: #f97316;
+      color: #fff;
+      padding: 16px 36px;
+      font-size: 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 10px 20px rgba(0,0,0,.2);
+    }
+
+    .cta:hover { background: #ea580c; }
+
+    .hero img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,.25);
+    }
+
+    /* VSL */
+    .vsl {
+      background: #7c2d12;
+      color: #fff;
+      text-align: center;
+    }
+
+    .vsl iframe {
+      width: 100%;
+      max-width: 860px;
+      height: 480px;
+      border-radius: 16px;
+      border: none;
+      box-shadow: 0 20px 40px rgba(0,0,0,.4);
+    }
+
+    /* BENEFÍCIOS */
+    .benefits { background: #fff; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: #f9fafb;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform .2s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card img {
+      width: 48px;
+      margin-bottom: 16px;
+    }
+
+    .card h3 { margin-bottom: 10px; color: #f97316; }
+
+    /* PROVA VISUAL */
+    .visual {
+      background: #fff7ed;
+    }
+
+    .visual-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
+    }
+
+    .visual img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 15px 30px rgba(0,0,0,.2);
+    }
+
+    /* SEGMENTOS */
+    .segments { background: #fff; text-align: center; }
+
+    .segments span {
+      display: inline-block;
+      background: #fff7ed;
+      margin: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* CTA FINAL */
+    .final-cta {
+      background: linear-gradient(135deg, #f97316, #fb923c);
+      color: #fff;
+      text-align: center;
+    }
+
+    footer {
+      background: #7c2d12;
+      color: #94a3b8;
+      text-align: center;
+      padding: 24px;
+      font-size: 14px;
+    }
+
+    @media(max-width:768px) {
+      .hero h1 { font-size: 36px; }
+      .vsl iframe { height: 260px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Mais controle, mais vendas e menos caos no seu restaurante</h1>
+        <p>O Webzilian® Food é um sistema profissional para restaurantes, delivery e food trucks que querem crescer com controle total da operação.</p>
+        <a href="#contato" class="cta">Quero falar com um especialista</a>
+      </div>
+      <div class="carousel">
+  <div class="carousel-track">
+    <div class="slide">
+      <img src="images/comandas.png" alt="Tela de comandas" />
+      <span>📋 Tela de comandas</span>
+    </div>
+    <div class="slide">
+      <img src="images/produtos.png" alt="Tela de produtos" />
+      <span>🧾 Tela de produtos</span>
+    </div>
+    <div class="slide">
+      <img src="images/delivery.png" alt="Tela de delivery" />
+      <span>🚚 Tela de delivery</span>
+    </div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- VSL -->
+  <section class="vsl">
+    <div class="container">
+      <h2 style="margin-bottom:30px; font-size:36px;">Assista e entenda por que restaurantes estão migrando para o Webzilian® Food</h2>
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom:50px;">Tudo o que você precisa em um único sistema</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" />
+          <h3>Comandas Inteligentes</h3>
+          <p>Controle mesas e clientes com divisão automática de valores e pagamentos.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" />
+          <h3>Delivery Automatizado</h3>
+          <p>Pedidos pelo cardápio digital e integração total com entregas.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" />
+          <h3>Cozinha Organizada</h3>
+          <p>Painel de preparo em tempo real, sem papel e sem confusão.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" />
+          <h3>PDV + Fiscal</h3>
+          <p>Venda rápido, emita NFC-e e controle o caixa com segurança.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png" />
+          <h3>Gestão em Tempo Real</h3>
+          <p>Dashboards e relatórios para decisões mais lucrativas.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/1041/1041884.png" />
+          <h3>Integração iFood</h3>
+          <p>Pedidos direto no sistema, sem erros manuais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+<section class="benefits" id="planos">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:20px;">Planos que cabem no seu negócio</h2>
+    <p style="text-align:center; margin-bottom:50px;">Planos a partir de <strong>R$ 119,90/mês</strong> com sistema completo de delivery e fiscal.<br/>🎓 Todos os planos incluem acesso ao <strong>Painel do Aluno</strong> com <strong>vídeos de treinamento completos do sistema</strong>.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Plano Básico</h3>
+        <p><strong>R$ 119,90/mês</strong></p>
+        <ul>
+          <li>NFe / NFCe ilimitado</li>
+          <li>Cadastros, estoque e produtos</li>
+          <li>Pedidos, comandas, mesas e delivery</li>
+          <li>SPED Fiscal + Gerenciador XML</li>
+          <li>Relatórios</li>
+          <li>🎓 Painel do Aluno</li>
+        </ul>
+        <p><strong>Suporte:</strong><br/>📧 E-mail<br/>⏱️ Até 8h úteis</p>
+        <a href="https://go.perfectpay.com.br/PPU38CQ55RS" class="cta" style="margin-top:20px; display:inline-block;">Assinar Plano Básico</a>
+      </div>
+
+      <div class="card" style="border:2px solid #f97316; transform:scale(1.03);">
+        <h3>Plano Intermediário ⭐</h3>
+        <p><strong>R$ 169,90/mês</strong></p>
+        <ul>
+          <li>Tudo do Básico</li>
+          <li>Financeiro completo</li>
+          <li>Boleto</li>
+          <li>SPED Contribuições</li>
+          <li>🎓 Painel do Aluno</li>
+        </ul>
+        <p><strong>Suporte:</strong><br/>📧 E-mail<br/>📞 Ligação agendada<br/>⚡ Prioridade média<br/>⏱️ Até 4h úteis</p>
+        <a href="https://go.perfectpay.com.br/PPU38CQ57Q0" class="cta" style="margin-top:20px; display:inline-block;">Assinar Plano Intermediário</a>
+      </div>
+
+      <div class="card">
+        <h3>Plano Avançado</h3>
+        <p><strong>R$ 219,90/mês</strong></p>
+        <ul>
+          <li>Tudo do Intermediário</li>
+          <li>Documentos fiscais avançados</li>
+          <li>Ideal para maior volume</li>
+          <li>🎓 Painel do Aluno</li>
+        </ul>
+        <p><strong>Suporte:</strong><br/>📧 E-mail<br/>📞 Ligação direta<br/>⚡ Prioritário<br/>⏱️ Até 2h úteis</p>
+        <a href="https://go.perfectpay.com.br/PPU38CQ57Q2" class="cta" style="margin-top:20px; display:inline-block;">Assinar Plano Avançado</a>
+      </div>
+
+      <div class="card">
+        <h3>Plano Premium 👑</h3>
+        <p><strong>R$ 289,90/mês</strong></p>
+        <ul>
+          <li>Operação sem limites</li>
+          <li>Ideal para redes e dark kitchens</li>
+          <li>Alto volume de vendas</li>
+          <li>🎓 Painel do Aluno</li>
+        </ul>
+        <p><strong>Suporte:</strong><br/>📧 E-mail<br/>📞 Ligação direta<br/>🔥 Ultra prioritário<br/>⏱️ Até 1h útil</p>
+        <a href="https://go.perfectpay.com.br/PPU38CQ57Q3" class="cta" style="margin-top:20px; display:inline-block;">Assinar Plano Premium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVAS SOCIAIS -->
+<section class="benefits" style="background:#fff;">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:50px;">Quem usa, recomenda</h2>
+    <div class="grid">
+      <div class="card">
+        <p>"Depois que implantamos o Webzilian® Food, o controle de comandas e delivery ficou muito mais rápido. Reduzimos erros e aumentamos o faturamento."</p>
+        <strong>— Carlos M., Restaurante & Grill</strong>
+      </div>
+      <div class="card">
+        <p>"O painel da cozinha mudou totalmente nossa operação. Hoje não usamos mais papel e ganhamos muito mais agilidade nos horários de pico."</p>
+        <strong>— Fernanda L., Pizzaria Premium</strong>
+      </div>
+      <div class="card">
+        <p>"Integração com iFood e fiscal funcionando perfeitamente. Além disso, os vídeos do painel do aluno ajudaram muito no treinamento da equipe."</p>
+        <strong>— João R., Dark Kitchen</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA VISUAL -->
+  <section class="visual">
+    <div class="container visual-grid">
+      <div>
+        <h2>Visual profissional que transmite confiança</h2>
+        <p>Uma plataforma moderna, rápida e intuitiva para sua equipe trabalhar melhor e seu cliente perceber a diferença.</p>
+        <a href="#contato" class="cta">Quero esse sistema no meu negócio</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" />
+    </div>
+  </section>
+
+  <!-- SEGMENTOS -->
+  <section class="segments">
+    <div class="container">
+      <h2>Ideal para</h2>
+      <div style="margin-top:30px;">
+        <span>Restaurantes</span>
+        <span>Bares</span>
+        <span>Pizzarias</span>
+        <span>Lanchonetes</span>
+        <span>Padarias</span>
+        <span>Food Trucks</span>
+        <span>Delivery</span>
+        <span>Buffets</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final-cta" id="contato">
+    <div class="container">
+      <h2 style="font-size:40px; margin-bottom:20px;">Pronto para profissionalizar sua operação?</h2>
+      <p style="font-size:20px; margin-bottom:30px;">Fale agora com um especialista e veja como aumentar suas vendas e controle.</p>
+      <a href="#" class="cta">Falar com Especialista Agora</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Webzilian® Food. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
